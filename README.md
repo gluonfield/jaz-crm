@@ -73,7 +73,7 @@ go run ./cmd/server & go run ./cmd/worker
 cd frontend && bun run dev
 ```
 
-`bun run check` in `frontend` runs unit tests, type checks, lint, builds and headless browser scenarios. Run `go test ./...` in `examples/embed` after changing the public API, and `sqlc generate` after changing SQL in `internal/storage/postgres/queries`. [CLAUDE.md](CLAUDE.md) and [AGENTS.md](AGENTS.md) hold the engineering and design rules.
+`bun run check` in `frontend` runs unit tests, type checks, lint, builds and headless browser scenarios. Run `go test ./...` in `examples/embed` after changing the public API, and `sqlc generate` after changing SQL in `internal/storage/postgres/queries`. [AGENTS.md](AGENTS.md) holds the engineering and design rules.
 
 ## Licence
 
